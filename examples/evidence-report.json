@@ -1,0 +1,23 @@
+{
+  "workflow": "code-review",
+  "task": "Inspect the synthetic example for an off-by-one error.",
+  "claims": [
+    {
+      "statement": "The loop excludes the last element.",
+      "level": "supported",
+      "evidence": [
+        "examples/fixtures/off_by_one.py:1-2"
+      ]
+    }
+  ],
+  "alternatives": [
+    "Use the full sequence"
+  ],
+  "uncertainties": [
+    "No caller inspected"
+  ],
+  "recommendation": "Check expected behavior for the last element.",
+  "verification": [
+    "Test a two-element sequence."
+  ]
+}
