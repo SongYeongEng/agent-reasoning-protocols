@@ -1,0 +1,23 @@
+{
+  "workflow": "debugging",
+  "task": "Illustrative case: repeated requests return stale values.",
+  "claims": [
+    {
+      "statement": "Cache invalidation may be missing.",
+      "level": "plausible",
+      "evidence": []
+    }
+  ],
+  "alternatives": [
+    "A stale upstream response",
+    "Incorrect cache key"
+  ],
+  "uncertainties": [
+    "No repository or logs inspected."
+  ],
+  "recommendation": "Reproduce with two writes and a read before changing the cache.",
+  "verification": [
+    "Add a test that writes value A, writes B, and reads B.",
+    "Run the existing cache tests."
+  ]
+}

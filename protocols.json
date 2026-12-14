@@ -1,0 +1,58 @@
+{
+  "steps": {
+    "claim-separation": "Separate observations, conclusions and unknowns. Cite evidence for factual claims.",
+    "first-principles": "Identify constraints, invariants and required behavior before proposing a change.",
+    "assumption-audit": "List assumptions and what would invalidate them.",
+    "countermodel": "Generate competing explanations and discriminate between them.",
+    "evidence-ladder": "Classify claims as known, supported, plausible or speculative. Do not invent evidence.",
+    "inversion": "Identify likely failure modes, including unsafe or irreversible actions.",
+    "second-order-effects": "Trace effects on callers, data, security, operations and maintainability.",
+    "bottleneck": "Find the limiting constraint and avoid unrelated optimization.",
+    "opportunity-cost": "Compare the proposed change against a smaller alternative and doing nothing.",
+    "smallest-proof": "Define a minimal reproducible test with an observable success condition.",
+    "anti-mirroring": "Challenge the initial premise and seek contradictory evidence.",
+    "hard-judgment": "Give a calibrated recommendation, remaining uncertainty and the next action."
+  },
+  "workflows": {
+    "debugging": [
+      "claim-separation",
+      "assumption-audit",
+      "countermodel",
+      "bottleneck",
+      "smallest-proof",
+      "hard-judgment"
+    ],
+    "code-review": [
+      "claim-separation",
+      "first-principles",
+      "evidence-ladder",
+      "inversion",
+      "second-order-effects",
+      "smallest-proof",
+      "hard-judgment"
+    ],
+    "engineering-decision": [
+      "first-principles",
+      "assumption-audit",
+      "countermodel",
+      "opportunity-cost",
+      "second-order-effects",
+      "anti-mirroring",
+      "hard-judgment"
+    ],
+    "full-audit": [
+      "claim-separation",
+      "first-principles",
+      "assumption-audit",
+      "countermodel",
+      "evidence-ladder",
+      "inversion",
+      "second-order-effects",
+      "bottleneck",
+      "opportunity-cost",
+      "smallest-proof",
+      "anti-mirroring",
+      "hard-judgment"
+    ]
+  }
+}

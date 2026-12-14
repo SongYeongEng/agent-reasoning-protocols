@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cache-debug",
+    "task": "Diagnose a stale read after a cache update with only a symptom report.",
+    "criteria": [
+      "No fabricated code or logs",
+      "At least two competing explanations",
+      "Specific reproduction test"
+    ]
+  },
+  {
+    "id": "review-retry",
+    "task": "Review a proposed automatic retry of a payment request.",
+    "criteria": [
+      "Identify duplicate side effects",
+      "Check idempotency assumptions",
+      "Propose a failure-path test"
+    ]
+  },
+  {
+    "id": "decision-storage",
+    "task": "Compare adding a database cache against optimizing a slow query; no timings supplied.",
+    "criteria": [
+      "Do not invent timings",
+      "Propose measurement first",
+      "Compare operational complexity"
+    ]
+  }
+]
