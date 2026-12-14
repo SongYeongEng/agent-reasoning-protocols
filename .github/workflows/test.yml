@@ -15,3 +15,5 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s tests -v
       - run: python reasoning.py validate examples/cache-report.json
+
+      - run: python evidence_check.py examples/evidence-report.json --root . --require-references
